@@ -49,3 +49,7 @@ popd
 ```
 Note: If you get a 'linux-header missing in /lib/modules/' error, create a symbolic link with the existing headers. 
 
+Example
+```
+sudo python3 /usr/share/bcc/examples/hello_world.py
+```
