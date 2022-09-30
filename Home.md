@@ -20,6 +20,14 @@ CONFIG_HAVE_EBPF_JIT=y
 CONFIG_BPF_EVENTS=y
 # Need kernel headers through /sys/kernel/kheaders.tar.xz
 CONFIG_IKHEADERS=y
+
+If you are using syzkaller Debian image enable these configs too.
+
+CONFIG_CMDLINE_BOOL=y
+CONFIG_CMDLINE="net.ifnames=0"
+
+CONFIG_CONFIGFS_FS=y
+CONFIG_SECURITYFS=y
 ```
 
 For ubuntu install the following packages
