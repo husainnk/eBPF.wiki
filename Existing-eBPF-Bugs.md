@@ -14,3 +14,20 @@ scalar32_min_max_xor
 ```
 
 Fix available in lkl library: No
+
+### Bug 2
+
+Writeup:
+https://pentera.io/blog/the-good-bad-and-compromisable-aspects-of-linux-ebpf/
+
+https://github.com/PenteraIO/CVE-2022-23222-POC
+
+CVE-2022-23222
+
+Fix:
+
+Affected Functions
+```
+kernel/bpf/verifier.c
+
+```
