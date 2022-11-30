@@ -1,4 +1,4 @@
-```
+```c
 struct bpf_reg_state {
         /* Ordering of fields matters.  See states_equal() */
         enum bpf_reg_type type;
