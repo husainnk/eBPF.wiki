@@ -21,3 +21,7 @@ check_cond_jmp_op()
 check_ld_imm()
 ```
 
+ALU OPS verification
+
+/* check validity of 32-bit and 64-bit arithmetic operations */
+static int check_alu_op(struct bpf_verifier_env *env, struct bpf_insn *insn)
