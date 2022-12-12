@@ -1,3 +1,13 @@
+TNUM
+```c
+struct tnum {
+          u64 value;
+         u64 mask;
+ }
+```c
+
+BPF Register State
+
 ```c
 struct bpf_reg_state {
         /* Ordering of fields matters.  See states_equal() */
