@@ -4,7 +4,7 @@ struct tnum {
           u64 value;
          u64 mask;
  }
-```c
+```
 
 BPF Register State
 
