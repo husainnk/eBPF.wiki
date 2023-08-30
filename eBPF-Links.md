@@ -55,3 +55,7 @@ https://android.googlesource.com/platform/external/bcc/+/HEAD/docs/tutorial_bcc_
 eBPF Loader
 ---
 https://kinvolk.io/blog/2018/10/exploring-bpf-elf-loaders-at-the-bpf-hackfest/
+
+Tracing Tutorials
+---
+https://www.brendangregg.com/blog/2019-01-01/learn-ebpf-tracing.html
